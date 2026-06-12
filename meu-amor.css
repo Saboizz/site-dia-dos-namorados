@@ -1,0 +1,121 @@
+body {
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    min-height: 100vh;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: white;
+
+    padding: 40px;
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+    max-width: 900px;
+}
+
+h1 {
+    color: #ff4f81;
+}
+
+h2 {
+    color: #444;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.foto {
+    width: 150px;
+    height: 200px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.3s;
+}
+
+.foto:hover {
+    transform: scale(1.08);
+}
+
+button {
+    padding: 15px 25px;
+    margin: 10px;
+
+    border: none;
+    border-radius: 30px;
+
+    cursor: pointer;
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+#sim {
+    background: #4CAF50;
+    color: white;
+}
+
+#sim:hover {
+    transform: scale(1.05);
+}
+
+#nao {
+    background: #ff4f81;
+    color: white;
+}
+
+#mensagem {
+    margin-top: 20px;
+    font-size: 22px;
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+.foto-final {
+    width: 250px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.coracao {
+    position: fixed;
+
+    font-size: 30px;
+
+    pointer-events: none;
+
+    animation: subir 4s linear forwards;
+}
+
+@keyframes subir {
+
+    0% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-600px);
+    }
+}
